@@ -1,1 +1,0 @@
-3760 Checkers Project
