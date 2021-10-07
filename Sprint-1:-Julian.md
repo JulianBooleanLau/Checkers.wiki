@@ -3,8 +3,8 @@ Meeting #1:
 October 4th, 2021. 6 PM
 
 Notes:
-Went over how the project board works and how issues are organized/handled.
-Issues are created through GitHub, then the issue is assigned members, tags, etc
+- Went over how the project board works and how issues are organized/handled.
+> - Issues are created through GitHub, then the issue is assigned members, tags, etc
 Once an issue is ready, link it up to a pull request for it to be reviewed
 Pull requests should come from a separate branch (yes it is a bit more tedious but its better practice that we will follow)
 Discussed the progress of the code. Currently, the board and game pieces are rendered dynamically through a script
