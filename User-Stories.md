@@ -13,12 +13,12 @@
 1. As a player, I want a starting screen so that I can view all the options the game has.
 1. As a player, I want to be able to view the rules from the main menu so I know how to play the game.
 1. As a player, I want to be able to play with someone else by taking turns on the machine so that I can play a game of checkers.
-1. Aka multiplayer (required)
+   * Aka multiplayer (required)
 1. As a player, I want to have both my turn and my opponent's turn timed so the game can be ended if it is taking too long.
 1. As a player, I want to see if I have won or lost at the end of the game so I know how I’m doing.
 1. As a player, I want to see my score so I know how I’m doing.
 1. As a player, I want to see my match history so I can compare how well I played to my previous games.
-1. Required
+  * Required
 1. As a player, I want to be match histories to include every move made during the match so that I can see how that match was played
 1. As a player, I want to be able to reset the board so that I can start a new match.
 1. As a player, I want to have the option of undoing my move so that I can have an easier time playing.
