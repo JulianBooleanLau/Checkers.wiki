@@ -1,3 +1,3 @@
-Milestone one is due October 16th
+**Milestone one is due October 16th**
 
 
