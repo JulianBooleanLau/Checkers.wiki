@@ -18,7 +18,7 @@
 1. As a player, I want to see if I have won or lost at the end of the game so I know how I’m doing.
 1. As a player, I want to see my score so I know how I’m doing.
 1. As a player, I want to see my match history so I can compare how well I played to my previous games.
-  * Required
+   * Required
 1. As a player, I want to be match histories to include every move made during the match so that I can see how that match was played
 1. As a player, I want to be able to reset the board so that I can start a new match.
 1. As a player, I want to have the option of undoing my move so that I can have an easier time playing.
