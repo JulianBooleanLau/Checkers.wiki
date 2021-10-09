@@ -1,7 +1,7 @@
 # **User Stories (Product Backlog)**
-Selected user stories should not include housekeeping tasks like authentication or setting preferences.  Your team will probably implement between 4 and 8 user stories per sprint. (Though only a few are well documented for the summary)
+**Selected user stories should not include housekeeping tasks like authentication or setting preferences.  Your team will probably implement between 4 and 8 user stories per sprint. (Though only a few are well documented for the summary)**
 
-Break down these user stories.
+
 
 As a player, I want to see a complete checkerboard so I can play the game.
 As a player, I want to see the checkers in the correct spots at the start of the game so I can see where my pieces are currently.
