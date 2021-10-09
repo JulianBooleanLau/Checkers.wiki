@@ -3,10 +3,10 @@
 
 [Product Backlog](https://docs.google.com/spreadsheets/d/1gGWP4yACM6liDRyicvZetJgKbyVpMM0OoZKmrnJqDbM/edit#gid=0)
 
-1. As a player, I want to see a complete checkerboard so I can play the game.
-1. As a player, I want to see the checkers in the correct spots at the start of the game so I can see where my pieces are currently.
-1. As a player, I want to be able to select any of my pieces and see the available moves so that I know what I can do this turn.
-1. As a player, I want to be able to move my pieces so that I can progress in the match.
+**1. As a player, I want to see a complete checkerboard so I can play the game.**
+**1. As a player, I want to see the checkers in the correct spots at the start of the game so I can see where my pieces are currently.**
+**1. As a player, I want to be able to select any of my pieces and see the available moves so that I know what I can do this turn.**
+**1. As a player, I want to be able to move my pieces so that I can progress in the match.**
 1. As a player, I want my move to be legal so that the game is properly played.
 1. As a player, I want to be able to capture my opponent’s pieces so that I can win.
 1. As a player, I want my piece to obtain a crown when it gets to the end of the checkerboard so it can move both ways.
