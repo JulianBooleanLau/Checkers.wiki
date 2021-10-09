@@ -1,0 +1,2 @@
+* **Scrum Processes:** Evidence of extra attention to scrum process including well-developed scrum boards, a groomed backlog, use of issue tracking (including regular issue updates, and documentation in the wiki on GitLab) 
+* **Agile Development:** Evidence of team processes including merge review, coding standards, use of a linter, build tools (CI is optional)
