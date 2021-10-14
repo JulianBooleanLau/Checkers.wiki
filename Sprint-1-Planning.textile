@@ -2,7 +2,7 @@
 **Date:** October 4th, 2021. 6 PM
 **Scrum Master:** Julian Lau
 
-Notes:
+**Notes:**
 * Went over how the project board works and how issues are organized/handled.
 ** Issues are created through GitHub, then the issue is assigned members, tags, etc
 ** Once an issue is ready, link it up to a pull request for it to be reviewed
