@@ -3,6 +3,8 @@
 **Scrum Master:** Julian
 **Meeting Duration:** 1 hr 5 mins
 
+***
+
 **Notes:**
 * Went over how the project board works and how issues are organized/handled.
 ** Issues are created through GitHub, then the issue is assigned members, tags, etc
