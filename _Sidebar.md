@@ -1,4 +1,4 @@
-# Wiki
+# Checkers Wiki
 
 * [Home](https://github.com/JulianBooleanLau/Checkers/wiki)
 
