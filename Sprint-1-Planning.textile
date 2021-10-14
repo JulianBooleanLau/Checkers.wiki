@@ -1,7 +1,6 @@
-Meeting #1:
-
-Date: October 4th, 2021. 6 PM
-Scrum Master: Julian Lau
+**Meeting #:** 1
+**Date:** October 4th, 2021. 6 PM
+**Scrum Master:** Julian Lau
 
 Notes:
 * Went over how the project board works and how issues are organized/handled.
