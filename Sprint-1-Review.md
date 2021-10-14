@@ -1,7 +1,9 @@
-**Meeting #:** 2
+**Meeting #:** 2 
 **Date:** October 13, 2021. 1 PM
 **Scrum Master:** Andrew
-**Meeting Duration:** 49 mins### 
+**Meeting Duration:** 49 mins
+
+***
 
 ### Minutes
 
