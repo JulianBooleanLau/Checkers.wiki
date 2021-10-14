@@ -1,6 +1,10 @@
 # Checkers Wiki
 
 * [Home](https://github.com/JulianBooleanLau/Checkers/wiki)
+* [Imporant Dates](https://github.com/JulianBooleanLau/Checkers/wiki/Important-Dates:)
+* [Meeting Schedule](https://github.com/JulianBooleanLau/Checkers/wiki/Meeting-Schedule:)
+* [User Stories](https://github.com/JulianBooleanLau/Checkers/wiki/User-Stories)
+
 
 **Sprint 1**
 * [Meeting #1](https://github.com/JulianBooleanLau/Checkers/wiki/Sprint-1--:-Meeting-%231-:-Julian)
