@@ -5,7 +5,7 @@
 
 ***
 
-### Minutes
+### Notes
 
 * Although we have made a little progress with moving pieces in Sprint 1, the moving pieces user story will be fully developed in Sprint 2, thus no more work shall be done on this feature.
 * Need to sync up Google docs/wiki/sheets
