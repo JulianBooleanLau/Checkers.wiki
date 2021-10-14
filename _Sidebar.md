@@ -7,8 +7,8 @@
 
 
 **Sprint 1**
-* [Meeting #1 - Planning](https://github.com/JulianBooleanLau/Checkers/wiki/Sprint-1--:-Meeting-%231-:-Julian)
-* [Meeting #2 - Review](https://github.com/JulianBooleanLau/Checkers/wiki/Sprint-1-:-Meeting-2-:-Andrew)
+* [Meeting #1 - Planning](https://github.com/JulianBooleanLau/Checkers/wiki/Sprint-1-Planning)
+* [Meeting #2 - Review](https://github.com/JulianBooleanLau/Checkers/wiki/Sprint-1-Review)
 
 **Sprint 2**
 
