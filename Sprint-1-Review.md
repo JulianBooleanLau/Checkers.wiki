@@ -1,4 +1,7 @@
-October 13, 2021. 1 PM
+
+Date: October 13, 2021. 1 PM
+Scrum Master: Andrew Peter
+
 
 ### Minutes
 
