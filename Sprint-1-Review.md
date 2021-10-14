@@ -9,7 +9,7 @@
 
 * Although we have made a little progress with moving pieces in Sprint 1, the moving pieces user story will be fully developed in Sprint 2, thus no more work shall be done on this feature.
 * Need to sync up Google docs/wiki/sheets
-* * The Google docs will be phased out
+** The Google docs will be phased out
 * * All information will be placed in the wiki, with links leading outwards if necessary (eg. Google sheets link for user stories)
 * User stories 2 and 3 were chosen for M1
 * * US #2: As a player, I want to see the checkers in the correct spots at the start of the game so I can see where my pieces currently are.
