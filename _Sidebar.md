@@ -3,4 +3,4 @@
 * [Home](https://github.com/JulianBooleanLau/Checkers/wiki)
 
 **Sprint 1**
-*[Test](https://github.com/JulianBooleanLau/Checkers/wiki/Important-Dates:)
+* [Meteing #1](https://github.com/JulianBooleanLau/Checkers/wiki/Important-Dates:)
