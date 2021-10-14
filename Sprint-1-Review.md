@@ -17,7 +17,8 @@
 
 ### Action Items
 
-* **Phil:** Document testing/user stories (specifically US #3)
-* **Julian:** Document testing/user stories (specifically US #2). Complete wiki import from Google docs.
-* **Andrew and David** to make sure we are following the scrum process/Project Management/Graded optional elements/align the three documents
-* **Everyone** to show what they did/complete individual assessments
+* **Phil:** Document testing/user stories (US #3). Tidy up unfinished code/pull requests.
+* **Julian:** Document testing/user stories (US #2). Complete wiki import from Google docs.
+* **Andrew:** Document Optional Graded elements (scrum development)
+* **David:**  Document Optional Graded elements (agile proccess)
+* **Everyone:** Show what they did/complete individual assessments
