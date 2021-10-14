@@ -11,8 +11,8 @@ sprint review meetings.
 
 # Milestone deadlines
 Your project is submitted as 3 milestones:
-- Project Milestone One (M1): Friday, October 15th, 9:00 am
-- Project Milestone Two (M2): Friday, November 5th, 9:00 am 
-- Project Milestone Three (M3): Friday, November 26th, 9:00 am 
+- Project Milestone One (M1): Friday, October 15th, 11:59 pm
+- Project Milestone Two (M2): Friday, November 5th, 11:59 pm
+- Project Milestone Three (M3): Friday, November 26th, 11:59 pm
 
 
