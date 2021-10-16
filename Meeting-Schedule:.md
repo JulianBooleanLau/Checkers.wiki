@@ -1,7 +1,7 @@
 # Bi-weekly Scrum Meeting
 
-* Every Monday, 6:00pm - 6:30pm
-* Every Friday, 6:00pm - 6:30pm
+* Every Monday, 6:00pm - 6:15pm
+* Every Friday, 6:00pm - 6:15pm
 
 # Sprint Planning & Review
 
