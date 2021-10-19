@@ -11,6 +11,9 @@
   * A lot of work does depend on being able to move pieces and the algorithm behind it so we will work on it first and decide how to balance stories out.
 * Since a lot of the foundational work is done, the group members who did less programming will transition to working on the game itself. Developers will just keep doing what they have been doing.
 * We want the game to be in a mostly playable state by the end of sprint 2. Then the game + multiplayer + polish should be done by sprint 3.
+* Discussing the algorithm of moving pieces / tracking the location of the piece relative to the board.
+  * Currently we use a 2D array to instantiate pieces. Using this, we can track the position of a piece using a certain tag. The tag would contain its board location (eg. A1, C3) which would be used to indicate what piece could go where.
+    * Eg. A red piece at A1 could only go to B2 as going left is off the board.
 
 ### Action Items
 
