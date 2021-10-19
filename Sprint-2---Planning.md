@@ -16,8 +16,9 @@
     * Eg. A red piece at A1 could only go to B2 as going left is off the board.
 
 ### Action Items
+More details in the product backlog/Github issues tab.
 
-* **Andrew:** Menu
-* **David:** 
-* **Julian:** Working 
-* **Phill:** 
+* **Andrew:** Menu user story
+* **David:** Restart game user story
+* **Julian:** Co-devloping piece movement + tile recognition
+* **Phill:** Co-devloping piece movement + tile recognition
