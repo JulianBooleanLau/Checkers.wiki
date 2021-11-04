@@ -3,7 +3,7 @@
 * [Home](https://github.com/JulianBooleanLau/Checkers/wiki)
 * [Imporant Dates](https://github.com/JulianBooleanLau/Checkers/wiki/Important-Dates:)
 * [Meeting Schedule](https://github.com/JulianBooleanLau/Checkers/wiki/Meeting-Schedule:)
-* [User Stories](https://github.com/JulianBooleanLau/Checkers/wiki/User-Stories)
+* [User Stories](https://docs.google.com/spreadsheets/d/1gGWP4yACM6liDRyicvZetJgKbyVpMM0OoZKmrnJqDbM/edit?usp=sharing)
 
 
 **Sprint 1**
@@ -13,7 +13,7 @@
 **Sprint 2**
 
 * [Sprint 2 - Planning](https://github.com/JulianBooleanLau/Checkers/wiki/Sprint-2---Planning)
-* [Sprint 2 - Review](https://github.com/JulianBooleanLau/Checkers/wiki/Sprint-2-Review)\
+* [Sprint 2 - Review](https://github.com/JulianBooleanLau/Checkers/wiki/Sprint-2-Review)
 * [Milestone 2 Document](https://docs.google.com/document/d/1zssqFwpklo9Uu18l2OES3X5ihejJzQAE89AXVKaOe7o/edit?usp=sharing)
 
 **Sprint 3**
