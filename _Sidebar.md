@@ -17,3 +17,5 @@
 * [Milestone 2 Document](https://docs.google.com/document/d/1zssqFwpklo9Uu18l2OES3X5ihejJzQAE89AXVKaOe7o/edit?usp=sharing)
 
 **Sprint 3**
+
+* [Sprint 3 - Planning](https://github.com/JulianBooleanLau/Checkers/wiki/Sprint-3-Planning)
