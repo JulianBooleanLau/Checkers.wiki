@@ -7,7 +7,8 @@
 
 ### Notes
 
-* 
+* Picked which user stories to do for Sprint 3
+fsdf
 
 ### Action Items
 
