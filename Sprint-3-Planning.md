@@ -11,8 +11,8 @@
 
 ### Action Items
 
-* **Phil:** 
-* **Julian:** 
-* **Andrew:** 
-* **David:**  
+* **Phil:** finish turn functionality
+* **Julian:** finish turn functionality/pieces show up on the side(user story 22)
+* **Andrew:** match history
+* **David:** improve menu/add animations
 * **Everyone:** 
