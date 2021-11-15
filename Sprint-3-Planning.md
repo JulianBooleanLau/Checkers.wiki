@@ -8,7 +8,6 @@
 ### Notes
 
 * Picked which user stories to do for Sprint 3
-* Looked over Sprint 1 feedback
 
 ### Action Items
 
