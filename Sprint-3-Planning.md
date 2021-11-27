@@ -1,7 +1,7 @@
 **Meeting #:** 5 <br/>
 **Date:** November 15th, 2021. 6 PM <br/>
 **Scrum Master:** David <br/>
-**Meeting Duration:** 12 mins
+**Meeting Duration:** 19 mins
 
 ***
 
@@ -12,8 +12,8 @@
 
 ### Action Items
 
-* **Phil:** finish turn functionality
-* **Julian:** finish turn functionality/pieces show up on the side(user story 22)
-* **Andrew:** match history
-* **David:** improve menu/add animations
+* **Phil:** Refactor turn functionality
+* **Julian:** Refactor turn functionality, Captured pieces show up on the side
+* **Andrew:** Match history, Player statistics
+* **David:** Improve menu, Add animations
 * **Everyone:** 
