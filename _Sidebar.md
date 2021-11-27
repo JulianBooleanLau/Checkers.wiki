@@ -9,6 +9,7 @@
 **Sprint 1**
 * [Sprint 1 - Planning](https://github.com/JulianBooleanLau/Checkers/wiki/Sprint-1-Planning)
 * [Sprint 1 - Review](https://github.com/JulianBooleanLau/Checkers/wiki/Sprint-1-Review)
+* [Milestone 1 Document](https://docs.google.com/document/d/1IbjFKatmDZD6z-YK8KJzNsM6REnnNLT9Ie0FEgYzlnE/edit?usp=sharing)
 
 **Sprint 2**
 
