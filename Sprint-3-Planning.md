@@ -7,8 +7,10 @@
 
 ### Notes
 
-* Picked which user stories to do for Sprint 3
-* Assigned roles
+* Turn functionality was too complicated and buggy for M2 and should be refactored for M3.
+* M2 was overall well done and contained the main game functionality.
+* M3 should contain the final touches and misc features such as match history.
+* Picked which user stories to do for Sprint 3.
 
 ### Action Items
 
