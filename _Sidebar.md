@@ -19,4 +19,4 @@
 **Sprint 3**
 
 * [Sprint 3 - Planning](https://github.com/JulianBooleanLau/Checkers/wiki/Sprint-3-Planning)
-* [Sprint 3 - Planning](https://github.com/JulianBooleanLau/Checkers/wiki/Sprint-3---Review)
+* [Sprint 3 - Review](https://github.com/JulianBooleanLau/Checkers/wiki/Sprint-3---Review)
